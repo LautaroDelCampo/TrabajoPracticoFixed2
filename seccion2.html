@@ -1,0 +1,236 @@
+<!DOCTYPE html>   
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Murf AI</title>
+    <link rel="stylesheet" href="estilos.css">
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+  /* Estilo de hover para links del navbar */
+  .nav-link:hover {
+    color: rgb(255, 255, 255);
+    background-color: #632ace59;
+    border-radius: 5px;
+ transition: all 0.3s ease;
+  }
+
+  /* Estilo de hover para items del dropdown */
+  .dropdown-item:hover {
+    background-color:  #632ace59;
+    color: white;
+    transition: all 0.3s ease;
+  }
+
+  /* Navbar personalizada con color y borde inferior */
+  .navbar-custom {
+    background-color: white; 
+    border-bottom: 3px solid rgb(131, 22, 204);
+
+    /* Imagen de fondo */
+    background-image: url('fondo real.jpg'); 
+    background-size: cover; 
+    background-position: center; 
+    background-repeat: no-repeat; 
+  }
+</style>
+</head>
+<body id="inicio">
+
+<nav class="navbar navbar-expand-lg navbar-custom p-3 fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">
+      <span style="color:#000000;"><label>LA</label></span> 
+      <span style="color:rgb(100, 24, 163);">INTELIGENCIA ARTIFICIAL</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" 
+            data-bs-target="#navbarNav" aria-controls="navbarNav" 
+            aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Volver a la Pagina Principal</a></li>
+        
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="categoriasDropdown" 
+             role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Categorías
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="categoriasDropdown">
+            <li><a class="dropdown-item" href="seccion3.html">Harpa</a></li>
+            <li><a class="dropdown-item" href="seccion4.html">Zapier</a></li>
+          </ul>
+        </li>
+           <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="categoriasDropdown" 
+             role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Secciones
+          </a>
+          <ul class="dropdown-menu" aria-labelledby="categoriasDropdown">
+             <li><a class="dropdown-item" href="#laia">Murf AI</a></li>
+            <li><a class="dropdown-item" href="#caracteristicas">Caracteristicas</a></li>
+            <li><a class="dropdown-item" href="#ventajas">Ventajas</a></li>
+               <li><a class="dropdown-item" href="#historia">Historia</a></li>
+            <li><a class="dropdown-item" href="#aplicaciones">Aplicaciones</a></li>
+             <li><a class="dropdown-item" href="#uso">Utilización</a></li>
+               <li><a class="dropdown-item" href="#vs">Ventajas y Desventajas</a></li>
+                      <li><a class="dropdown-item" href="#futuro">Futuro AI</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a class="nav-link" href="https://github.com/LautaroDelCampo" target="_blank">Contacto</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+      <h1 class="subtitulo">Murf AI</h1>
+ <main class="container mt-5 pt-5" id="laia">
+
+    <!-- QUE ES MURF -->
+    <section class="mb-5">
+      <h2 class="test">¿Que es Murf AI?</h2>
+      <p><strong>Murf AI</strong> es una plataforma de inteligencia artificial que transforma texto en voz con calidad casi humana. 
+      Es utilizada en publicidad, educación, podcasts, narraciones y presentaciones profesionales, reduciendo costos y tiempos de producción.</p>
+
+      <!-- CARACTERISTICAS -->
+      <h2 class="test" id="caracteristicas">Características de Murf AI</h2>
+      <ul>
+        <li>Más de 120 voces disponibles en distintos idiomas.</li>
+        <li>Ajuste de tono, velocidad, acento y emoción.</li>
+        <li>Integración con presentaciones de PowerPoint y Google Slides.</li>
+        <li>Posibilidad de añadir música de fondo o efectos sonoros.</li>
+        <li>Interfaz sencilla y accesible para todo tipo de usuario.</li>
+        <li>Exportación rápida en formatos de audio estándar (MP3, WAV).</li>
+      </ul>
+
+      <img src="murfinterfaz.jpg" alt="Murf AI Interfaz" class="img-fluid mb-4">
+
+
+      <!-- VENTAJAS -->
+      <h2 class="test" id="ventajas">Ventajas frente a grabaciones tradicionales</h2>
+      <p>A diferencia de un estudio de grabación, <em>Murf AI</em> permite crear voces sin necesidad de locutores, logrando rapidez, bajo costo y escalabilidad. 
+      Esto resulta clave para empresas que producen mucho contenido digital.</p>
+
+
+      <!-- TABLA -->
+      <table class="table table-striped">
+        <thead>
+          <tr>
+            <th>Característica</th>
+            <th>Murf AI</th>
+            <th>Locutor Humano</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Tiempo de entrega</td>
+            <td>Inmediato</td>
+            <td>Días</td>
+          </tr>
+          <tr>
+            <td>Costo</td>
+            <td>Bajo</td>
+            <td>Alto</td>
+          </tr>
+          <tr>
+            <td>Edición</td>
+            <td>En segundos</td>
+            <td>Requiere regrabación</td>
+          </tr>
+          <tr>
+            <td>Idiomas disponibles</td>
+            <td>+20</td>
+            <td>Limitado</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <!-- HISTORIA -->
+      <h2 class="test" id="historia">Historia y desarrollo</h2>
+      <p><strong>Murf AI</strong> fue fundada en 2020 por un equipo de ingenieros y especialistas en aprendizaje automático. 
+      Su misión es democratizar el acceso a voces profesionales utilizando <em>deep learning</em>. 
+      Desde entonces, ha crecido hasta convertirse en una de las principales plataformas de generación de voz, 
+      utilizada en más de 100 países.</p>
+
+      <!-- USOS -->
+      <h2 class="test" id="aplicaciones">Aplicaciones principales</h2>
+      <ul>
+        <li><strong>Educación:</strong> creación de audiolibros, cursos en línea y explicaciones interactivas.</li>
+        <li><strong>Marketing:</strong> anuncios de radio, comerciales y presentaciones corporativas.</li>
+        <li><strong>Podcasting:</strong> generación de voces sin necesidad de locutores profesionales.</li>
+        <li><strong>Accesibilidad:</strong> apoyo a personas con dificultades visuales o de lectura.</li>
+        <li><strong>Creación de contenido digital:</strong> YouTube, reels, TikTok, etc.</li>
+      </ul>
+
+      <!-- COMO UTILIZAR MURF-->
+      <h2 class="test" id="uso">Cómo usar Murf AI</h2>
+      <ol>
+        <li>Registrarse en la página oficial <a href="https://murf.ai" target="_blank" rel="noopener noreferrer">Murf.ai</a>.</li>
+        <li>Ingresar o copiar el texto que se desea convertir en audio.</li>
+        <li>Elegir el idioma y la voz preferida entre las disponibles.</li>
+        <li>Configurar parámetros como velocidad, entonación y emoción.</li>
+        <li>Escuchar una vista previa y hacer ajustes en segundos.</li>
+        <li>Descargar el archivo en formato de audio deseado.</li>
+      </ol>
+
+      <!-- VENTAJAS Y DESVENTAJAS -->
+      <h2 class="test" id="vs">Ventajas y desventajas</h2>
+      <ul>
+        <li><strong>Ventajas:</strong> rapidez, accesibilidad, costos bajos, variedad de voces, facilidad de uso.</li>
+        <li><strong>Desventajas:</strong> las voces, aunque muy realistas, pueden sonar un poco artificiales en contextos muy emotivos.</li>
+      </ul>
+
+      <h2 class="test" id="futuro">Futuro de Murf AI</h2>
+      <p>Se espera que Murf AI siga evolucionando para ofrecer voces aún más naturales, con pausas, respiraciones y emociones más humanas. 
+      Además, podría integrarse con asistentes virtuales, videojuegos y cine, ampliando aún más sus aplicaciones.</p>
+
+      <p>Conocé más visitando: 
+        <a href="https://murf.ai" target="_blank" rel="noopener noreferrer" class="link">https://murf.ai</a>
+      </p>
+    </section>
+
+
+
+
+ <!-- MATERIAL-CONTENIDO -->
+<section>
+  <h1 class="titulo2" id="material">Contenido</h1>
+  <h2 class="test">Material Extraído de:</h2>
+<nav style="background-color: white;">
+  <ul>
+      <!-- Murf AI -->
+      <li><a href="https://murf.ai" class="link" target="_blank" rel="noopener noreferrer">Murf AI (Oficial)</a></li>
+      <br>
+      <li><a href="https://www.eweek.com/artificial-intelligence/murf-ai-review/" class="link" target="_blank" rel="noopener noreferrer">Murf Review - eWeek</a></li>
+      <br>
+      <li><a href="https://geekflare.com/reviews/murf-ai-review/" class="link" target="_blank" rel="noopener noreferrer">Murf Review - Geekflare</a></li>
+      <br>
+      <li><a href="https://www.canva.com/apps/AAFlnMQm--8/murf-ai" class="link" target="_blank" rel="noopener noreferrer">Murf en Canva</a></li>
+      <br>
+  </ul>
+  </nav>
+</section>
+
+
+<!-- VOLVER ARRIBA-->
+<br>
+<a href="#inicio" class="btn btn-dark mt-3" style="position: fixed; bottom: 20px; right: 20px;">Volver arriba</a>
+ </main>
+  
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+
+  <!-- FOOTER -->
+ <footer class="bg-dark text-white text-center py-1 mt-5 shadow-lg rounded-top">
+  <p class="mb-1">Trabajo práctico - Inteligencia Artificial | © 2025</p>
+  <p class="mb-1">Nombre - Joaquín Brumatti</p>
+  <p class="mb-0">Curso - 5° "C"</p>
+ </footer>
+ 
+</body>
+</html>
